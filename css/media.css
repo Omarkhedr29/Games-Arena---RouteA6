@@ -1,0 +1,35 @@
+@media screen and (max-width: 1400px) {
+    
+}
+@media screen and (max-width: 1200px) {
+
+}
+@media screen and (max-width: 992px) {
+    html{
+        font-size: 15px;
+    }
+    .our-games .cardy{
+        border-radius: 16px !important;
+    }
+}
+@media screen and (max-width: 768px) {
+    html{
+        font-size: 13px;
+    }
+    .hero h1{
+    font-size: 3rem;
+}
+}
+@media screen and (max-width: 576px) {
+    html{
+        font-size: 11px;
+    }
+        .hero h1{
+    font-size: 2.5rem;
+}
+}
+@media screen and (min-width: 992px) {
+ .border-lg-none {
+        border: none !important;
+    }
+}
